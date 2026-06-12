@@ -12,21 +12,19 @@ Before running or deploying, your project folder must look like this:
 tesla-stock-app/
 ├── app.py
 ├── requirements.txt
-├── data/
-│   └── TSLA.csv                 <- same CSV used to train the models
-└── models/
-    ├── best_LSTM_h1.keras
-    ├── best_LSTM_h5.keras
-    ├── best_LSTM_h10.keras
-    ├── best_SimpleRNN_h1.keras
-    ├── best_SimpleRNN_h5.keras
-    ├── best_SimpleRNN_h10.keras
-    ├── best_LSTM_opt_h1.keras        (optional — from GridSearchCV step)
-    ├── best_LSTM_opt_h5.keras
-    ├── best_LSTM_opt_h10.keras
-    ├── best_SimpleRNN_opt_h1.keras
-    ├── best_SimpleRNN_opt_h5.keras
-    └── best_SimpleRNN_opt_h10.keras
+├── TSLA.csv
+├── best_LSTM_h1.keras
+├── best_LSTM_h5.keras
+├── best_LSTM_h10.keras
+├── best_SimpleRNN_h1.keras
+├── best_SimpleRNN_h5.keras
+├── best_SimpleRNN_h10.keras
+├── best_LSTM_opt_h1.keras        (optional — from GridSearchCV step)
+├── best_LSTM_opt_h5.keras
+├── best_LSTM_opt_h10.keras
+├── best_SimpleRNN_opt_h1.keras
+├── best_SimpleRNN_opt_h5.keras
+└── best_SimpleRNN_opt_h10.keras
 ```
 
 > **Where do these `.keras` files come from?**

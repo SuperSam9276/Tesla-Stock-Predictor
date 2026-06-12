@@ -1,24 +1,7 @@
 """
 Tesla Stock Price Prediction — Streamlit App
 =============================================
-Loads pre-trained SimpleRNN / LSTM models (trained in the companion notebook),
-fetches the latest TSLA price history, and predicts the next 1 / 5 / 10-day
-closing prices.
-
-Folder layout expected:
-    app.py
-    requirements.txt
-    data/TSLA.csv               <- the same historical CSV used for training
-    models/best_LSTM_h1.keras
-    models/best_LSTM_h5.keras
-    models/best_LSTM_h10.keras
-    models/best_SimpleRNN_h1.keras
-    models/best_SimpleRNN_h5.keras
-    models/best_SimpleRNN_h10.keras
-    models/best_LSTM_opt_h1.keras        (optional, if you ran GridSearchCV step)
-    models/best_LSTM_opt_h5.keras
-    ... etc
-"""
+Loads pre-trained SimpleRNN / LSTM models (trained in the companion notebook)"""
 
 import os
 from datetime import datetime, timedelta
@@ -40,8 +23,8 @@ WINDOW_SIZE = 60          # must match the notebook (sliding window length)
 HORIZONS = [1, 5, 10]     # prediction horizons supported
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODELS_DIR = os.path.join(BASE_DIR, "models")
-DATA_PATH = os.path.join(BASE_DIR, "data", "TSLA.csv")
+MODELS_DIR = BASE_DIR
+DATA_PATH = os.path.join(BASE_DIR, "TSLA.csv")
 
 st.set_page_config(
     page_title="Tesla Stock Price Predictor",
